@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Carrello | Ferramenta Brizzi</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" 
+    rel="stylesheet"
+  >
+</head>
+
+<body>
+
+  <div class="top-bar">
+    <p>Spedizione in tutta Italia • Ritiro gratuito in negozio</p>
+  </div>
+
+  <header class="header">
+    <a href="index.html" class="logo">
+      <div class="logo-box">F</div>
+      <div>
+        <span>Ferramenta</span>
+        <strong>Brizzi</strong>
+      </div>
+    </a>
+
+    
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="catalogo.html">Catalogo</a>
+      
+      <a href="contatti.html">Contatti</a>
+    </nav>
+    <a href="carrello.html" class="cart-btn">
+      Carrello <span id="cartCount">0</span>
+    </a>
+  </header>
+
+  <section class="cart-hero">
+    <span class="tag">Il tuo carrello</span>
+    <h1>Controlla i prodotti prima di completare l’ordine.</h1>
+    <p>
+      Puoi modificare le quantità, rimuovere articoli e scegliere se procedere
+      con spedizione o ritiro in negozio.
+    </p>
+  </section>
+
+  <main class="cart-page">
+
+    <section class="cart-list-section">
+
+      <div class="cart-top">
+        <div>
+          <span id="cartItemsLabel">0 prodotti nel carrello</span>
+          <h2>Prodotti selezionati</h2>
+        </div>
+
+        <a href="catalogo.html" class="continue-shopping">
+          Continua gli acquisti
+        </a>
+      </div>
+
+      <div class="cart-list" id="cartList">
+        <!-- Prodotti caricati da carrello.js -->
+      </div>
+
+      <div class="empty-cart" id="emptyCart">
+        <h3>Il carrello è vuoto</h3>
+        <p>Vai al catalogo e aggiungi i prodotti che ti servono.</p>
+        <a href="catalogo.html" class="btn btn-red">Vai al catalogo</a>
+      </div>
+
+    </section>
+
+    <aside class="cart-summary">
+
+      <h3>Riepilogo ordine</h3>
+
+      <div class="summary-row">
+        <span>Totale prodotti</span>
+        <strong id="subtotal">€0,00</strong>
+      </div>
+
+      <div class="summary-row">
+        <span>Spedizione</span>
+        <strong id="shippingCost">€0,00</strong>
+      </div>
+
+      <div class="shipping-box">
+        <h4>Metodo di consegna</h4>
+
+        <label>
+          <input type="radio" name="shipping" value="home" checked>
+          Spedizione a domicilio
+        </label>
+
+        <label>
+          <input type="radio" name="shipping" value="pickup">
+          Ritiro gratuito in negozio
+        </label>
+
+        <p id="shippingNote">
+          Spedizione standard €6,90. Gratis sopra €79,00.
+        </p>
+      </div>
+
+      <div class="summary-total">
+        <span>Totale ordine</span>
+        <strong id="orderTotal">€0,00</strong>
+      </div>
+
+      <a href="checkout.html" class="checkout-btn" id="checkoutBtn">
+        Procedi all’ordine
+      </a>
+
+      <button class="clear-cart-btn" id="clearCartBtn">
+        Svuota carrello
+      </button>
+
+    </aside>
+
+  </main>
+
+  <section class="cta">
+    <div>
+      <span>Hai dubbi sui prodotti?</span>
+      <h2>Contattaci prima di completare l’ordine.</h2>
+      <p>Ti aiutiamo a verificare compatibilità, disponibilità e spedizione.</p>
+    </div>
+
+    <a href="#" class="btn btn-white">Richiedi assistenza</a>
+  </section>
+
+  <footer class="footer">
+    <div>
+      <h3>Ferramenta Online</h3>
+      <p>Prodotti per casa, lavoro, edilizia e fai da te.</p>
+    </div>
+
+    <div>
+      <h4>Negozio</h4>
+      <a href="catalogo.html">Catalogo</a>
+      <a href="#">Offerte</a>
+      <a href="#">Nuovi arrivi</a>
+    </div>
+
+    <div>
+      <h4>Assistenza</h4>
+      <a href="#">Contatti</a>
+      <a href="#">Spedizioni</a>
+      <a href="#">Pagamenti</a>
+    </div>
+  </footer>
+<div>
+  <h4>Informazioni</h4>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="cookie.html">Cookie Policy</a>
+  <a href="termini.html">Termini e Condizioni</a>
+  <a href="spedizioni-resi.html">Spedizioni e Resi</a>
+  <a href="pagamenti.html">Pagamenti</a>
+</div>
+  <script src="carrello.js"></script>
+</body>
+</html>

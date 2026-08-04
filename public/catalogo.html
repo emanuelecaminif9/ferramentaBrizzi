@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Catalogo | Ferramenta Brizzi</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" 
+    rel="stylesheet"
+  >
+</head>
+
+<body>
+
+  <div class="top-bar">
+    <p>Spedizione in tutta Italia • Ritiro gratuito in negozio</p>
+  </div>
+
+  <header class="header">
+    <a href="index.html" class="logo">
+      <div class="logo-box">B</div>
+      <div>
+        <span>Ferramenta</span>
+        <strong>Brizzi</strong>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="catalogo.html">Catalogo</a>
+      <a href="contatti.html">Contatti</a>
+    </nav>
+
+    <a href="carrello.html" class="cart-btn">
+      Carrello <span id="cartCount">0</span>
+    </a>
+  </header>
+
+  <section class="catalog-hero">
+    <span class="tag">Catalogo prodotti</span>
+
+    <h1>
+      Tutti i prodotti della ferramenta.
+    </h1>
+
+    <p>
+      Cerca articoli, filtra per categoria e aggiungi al carrello i prodotti disponibili.
+    </p>
+  </section>
+
+  <main class="catalog-page">
+
+    <aside class="catalog-sidebar">
+
+      <div class="filter-box">
+        <label for="searchInput">Cerca prodotto</label>
+        <input 
+          type="text" 
+          id="searchInput" 
+          placeholder="Cerca per nome, codice, marca..."
+        >
+      </div>
+
+      <div class="filter-box">
+        <label for="categoryFilter">Categoria</label>
+        <select id="categoryFilter">
+          <option value="">Tutte le categorie</option>
+        </select>
+      </div>
+
+      <div class="filter-box">
+        <label for="sortSelect">Ordina</label>
+        <select id="sortSelect">
+          <option value="">Più recenti</option>
+          <option value="price-asc">Prezzo crescente</option>
+          <option value="price-desc">Prezzo decrescente</option>
+          <option value="name-asc">Nome A-Z</option>
+          <option value="name-desc">Nome Z-A</option>
+        </select>
+      </div>
+
+    </aside>
+
+    <section class="catalog-content">
+
+      <div class="catalog-toolbar">
+        <div>
+          <span id="productsCount">0 prodotti trovati</span>
+          <h2>Prodotti disponibili</h2>
+        </div>
+      </div>
+
+      <div id="productsGrid" class="catalog-products-grid">
+        <div class="catalog-loading">
+          Caricamento prodotti...
+        </div>
+      </div>
+
+      <div class="load-more-wrapper">
+        <button id="loadMoreBtn" class="load-more-btn">
+          Carica altri prodotti
+        </button>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div>
+      <h3>Ferramenta Brizzi</h3>
+      <p>Prodotti per casa, lavoro, edilizia e fai da te.</p>
+    </div>
+
+    <div>
+      <h4>Negozio</h4>
+      <a href="catalogo.html">Catalogo</a>
+      <a href="carrello.html">Carrello</a>
+      <a href="contatti.html">Contatti</a>
+    </div>
+
+    <div>
+      <h4>Informazioni</h4>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookie.html">Cookie Policy</a>
+      <a href="termini.html">Termini e Condizioni</a>
+      <a href="spedizioni-resi.html">Spedizioni e Resi</a>
+      <a href="pagamenti.html">Pagamenti</a>
+    </div>
+  </footer>
+
+  <script src="catalogo.js"></script>
+</body>
+</html>

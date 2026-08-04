@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Admin Prodotti | Ferramenta Brizzi</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" 
+    rel="stylesheet"
+  >
+</head>
+
+<body>
+
+  <div class="top-bar">
+    <p>Pannello admin • Gestione prodotti ferramenta</p>
+  </div>
+
+  <header class="header">
+    <a href="index.html" class="logo">
+      <div class="logo-box">F</div>
+      <div>
+        <span>Ferramenta</span>
+        <strong>Admin</strong>
+      </div>
+    </a>
+
+    <nav class="nav">
+           <a href="admin-dashboard.html">Dashboard</a>
+       <a href="admin-ordini.html">Ordini</a>
+ <a href="admin-prodotti.html">Prodotti</a>
+      <a href="index.html">Sito</a>
+    </nav>
+
+    <button id="logoutAdmin" class="cart-btn">Logout</button>
+  </header>
+
+  <section class="admin-hero">
+    <span class="tag">Area amministratore</span>
+    <h1>Gestione prodotti</h1>
+    <p>
+      Da qui puoi controllare il catalogo, aggiungere nuovi prodotti,
+      importarli da CSV e gestire prezzi, quantità e disponibilità.
+    </p>
+  </section>
+
+  <main class="admin-products-page">
+
+    <!-- IMPORT CSV -->
+    <section class="admin-import-section">
+      <div class="admin-toolbar">
+        <div>
+          <span>Import catalogo</span>
+          <h2>Carica prodotti da CSV</h2>
+        </div>
+      </div>
+
+      <form id="importForm" class="admin-import-form">
+        <div class="form-group">
+          <label for="csvFile">File CSV prodotti</label>
+          <input type="file" id="csvFile" accept=".csv" required>
+        </div>
+
+        <button type="submit" class="admin-submit-btn">
+          Importa CSV
+        </button>
+
+        <p id="importMessage" class="admin-form-message"></p>
+      </form>
+    </section>
+
+    <!-- FORM PRODOTTO -->
+    <section class="admin-product-form-section">
+      <div class="admin-toolbar">
+        <div>
+          <span>Prodotto</span>
+          <h2>Aggiungi / modifica prodotto</h2>
+        </div>
+      </div>
+
+      <form id="productForm" class="admin-product-form">
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="codice">Codice *</label>
+            <input type="text" id="codice" placeholder="Es. TRAP-001" required>
+          </div>
+
+          <div class="form-group">
+            <label for="nome">Nome prodotto *</label>
+            <input type="text" id="nome" placeholder="Es. Trapano Bosch" required>
+          </div>
+
+          <div class="form-group">
+            <label for="slug">Slug *</label>
+            <input type="text" id="slug" placeholder="trapano-bosch" required>
+          </div>
+
+          <div class="form-group">
+            <label for="categoria">Categoria *</label>
+            <select id="categoria" required>
+              <option value="">Seleziona categoria</option>
+              <option value="Viti e Bulloni">Viti e Bulloni</option>
+              <option value="Utensili Manuali">Utensili Manuali</option>
+              <option value="Utensili Elettrici">Utensili Elettrici</option>
+              <option value="Vernici">Vernici</option>
+              <option value="Elettrico">Elettrico</option>
+              <option value="Giardinaggio">Giardinaggio</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="sottocategoria">Sottocategoria</label>
+            <input type="text" id="sottocategoria" placeholder="Es. Trapani">
+          </div>
+
+          <div class="form-group">
+            <label for="marca">Marca</label>
+            <input type="text" id="marca" placeholder="Es. Bosch">
+          </div>
+
+          <div class="form-group">
+            <label for="prezzo">Prezzo *</label>
+            <input type="number" id="prezzo" step="0.01" min="0" placeholder="Es. 89.90" required>
+          </div>
+
+          <div class="form-group">
+            <label for="prezzoVecchio">Prezzo vecchio</label>
+            <input type="number" id="prezzoVecchio" step="0.01" min="0" placeholder="Es. 119.90">
+          </div>
+
+          <div class="form-group">
+            <label for="quantita">Quantità *</label>
+            <input type="number" id="quantita" min="0" placeholder="Es. 20" required>
+          </div>
+
+          <div class="form-group">
+            <label for="peso">Peso kg</label>
+            <input type="number" id="peso" step="0.01" min="0" placeholder="Es. 1.5">
+          </div>
+
+          <div class="form-group full">
+            <label for="immagine">URL immagine</label>
+            <input type="text" id="immagine" placeholder="https://...">
+          </div>
+
+          <div class="form-group full">
+            <label for="descrizione">Descrizione</label>
+            <textarea id="descrizione" rows="4" placeholder="Descrizione breve del prodotto..."></textarea>
+          </div>
+        </div>
+
+        <div class="admin-checkbox-row">
+          <label>
+            <input type="checkbox" id="disponibile" checked>
+            Disponibile
+          </label>
+
+          <label>
+            <input type="checkbox" id="spedibile" checked>
+            Spedibile
+          </label>
+
+          <label>
+            <input type="checkbox" id="inEvidenza">
+            In evidenza
+          </label>
+        </div>
+
+        <div class="admin-form-actions">
+          <button type="submit" class="admin-submit-btn" id="submitProductBtn">
+            Salva prodotto
+          </button>
+
+          <button type="button" class="admin-cancel-btn" id="cancelEditBtn">
+            Annulla modifica
+          </button>
+        </div>
+
+        <p id="productFormMessage" class="admin-form-message"></p>
+
+      </form>
+    </section>
+
+    <!-- LISTA PRODOTTI -->
+    <section class="admin-products-list-section">
+
+      <div class="admin-toolbar">
+        <div>
+          <span id="productsCount">0 prodotti trovati</span>
+          <h2>Prodotti nel database</h2>
+        </div>
+
+        <button id="refreshProducts" class="admin-refresh-btn">
+          Aggiorna prodotti
+        </button>
+      </div>
+
+      <div id="adminProductsList" class="admin-products-list">
+        <!-- Prodotti caricati da admin-prodotti.js -->
+      </div>
+
+      <div id="emptyProducts" class="empty-admin">
+        <h3>Nessun prodotto trovato</h3>
+        <p>Aggiungi un prodotto dal modulo oppure importa un file CSV.</p>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div>
+      <h3>Ferramenta Admin</h3>
+      <p>Pannello di gestione per ordini e catalogo prodotti.</p>
+    </div>
+
+    <div>
+      <h4>Gestione</h4>
+      <a href="admin-ordini.html">Ordini</a>
+      <a href="admin-prodotti.html">Prodotti</a>
+      <a href="#">Clienti</a>
+    </div>
+
+    <div>
+      <h4>Sito</h4>
+      <a href="index.html">Home</a>
+      <a href="catalogo.html">Catalogo</a>
+      <a href="carrello.html">Carrello</a>
+    </div>
+  </footer>
+
+  <script src="admin-prodotti.js"></script>
+</body>
+</html>

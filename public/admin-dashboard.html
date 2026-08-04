@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Dashboard Admin | Ferramenta Brizzi</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" 
+    rel="stylesheet"
+  >
+</head>
+
+<body>
+
+  <div class="top-bar">
+    <p>Pannello admin • Ferramenta Brizzi</p>
+  </div>
+
+  <header class="header">
+    <a href="admin-dashboard.html" class="logo">
+      <div class="logo-box">B</div>
+      <div>
+        <span>Admin</span>
+        <strong>Brizzi</strong>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a href="admin-dashboard.html">Dashboard</a>
+      <a href="admin-ordini.html">Ordini</a>
+      <a href="admin-prodotti.html">Prodotti</a>
+      <a href="index.html">Sito</a>
+    </nav>
+
+    <button id="logoutAdmin" class="cart-btn">Logout</button>
+  </header>
+
+  <section class="admin-dashboard-hero">
+    <span class="tag">Area amministratore</span>
+
+    <h1>Dashboard gestionale</h1>
+
+    <p>
+      Controlla ordini, pagamenti, incassi e prodotti direttamente dal pannello admin.
+    </p>
+  </section>
+
+  <main class="dashboard-page">
+
+    <section class="dashboard-stats-grid">
+
+      <article class="dashboard-stat-card">
+        <div class="dashboard-stat-icon">📦</div>
+        <span>Ordini totali</span>
+        <strong id="totalOrders">0</strong>
+        <p>Tutti gli ordini ricevuti dal sito.</p>
+      </article>
+
+      <article class="dashboard-stat-card">
+        <div class="dashboard-stat-icon">✅</div>
+        <span>Ordini pagati</span>
+        <strong id="paidOrders">0</strong>
+        <p>Ordini con pagamento confermato.</p>
+      </article>
+
+      <article class="dashboard-stat-card">
+        <div class="dashboard-stat-icon">⏳</div>
+        <span>Pagamenti in attesa</span>
+        <strong id="pendingPayments">0</strong>
+        <p>Ordini da pagare o da verificare.</p>
+      </article>
+
+      <article class="dashboard-stat-card">
+        <div class="dashboard-stat-icon">💰</div>
+        <span>Incasso pagato</span>
+        <strong id="totalRevenue">€0,00</strong>
+        <p>Totale degli ordini pagati.</p>
+      </article>
+
+      <article class="dashboard-stat-card">
+        <div class="dashboard-stat-icon">🧰</div>
+        <span>Prodotti catalogo</span>
+        <strong id="totalProducts">0</strong>
+        <p>Prodotti presenti nel database.</p>
+      </article>
+
+      <article class="dashboard-stat-card warning">
+        <div class="dashboard-stat-icon">⚠️</div>
+        <span>Scorte basse</span>
+        <strong id="lowStockProducts">0</strong>
+        <p>Prodotti con quantità uguale o inferiore a 5.</p>
+      </article>
+
+    </section>
+
+    <section class="dashboard-content-grid">
+
+      <div class="dashboard-panel">
+        <div class="dashboard-panel-header">
+          <div>
+            <span>Ultimi ordini</span>
+            <h2>Ordini recenti</h2>
+          </div>
+
+          <a href="admin-ordini.html" class="dashboard-link-btn">
+            Vedi tutti
+          </a>
+        </div>
+
+        <div id="latestOrders" class="latest-orders-list">
+          <div class="dashboard-loading">
+            Caricamento ultimi ordini...
+          </div>
+        </div>
+      </div>
+
+      <aside class="dashboard-panel dashboard-actions-panel">
+        <div class="dashboard-panel-header">
+          <div>
+            <span>Azioni rapide</span>
+            <h2>Gestione</h2>
+          </div>
+        </div>
+
+        <div class="dashboard-actions">
+          <a href="admin-prodotti.html">
+            <span>➕</span>
+            <div>
+              <strong>Aggiungi prodotto</strong>
+              <small>Inserisci o modifica prodotti del catalogo.</small>
+            </div>
+          </a>
+
+          <a href="admin-ordini.html">
+            <span>📦</span>
+            <div>
+              <strong>Gestisci ordini</strong>
+              <small>Controlla clienti, pagamenti e consegne.</small>
+            </div>
+          </a>
+
+          <a href="catalogo.html">
+            <span>🛒</span>
+            <div>
+              <strong>Visualizza catalogo</strong>
+              <small>Controlla come vede il cliente i prodotti.</small>
+            </div>
+          </a>
+
+          <a href="contatti.html">
+            <span>📞</span>
+            <div>
+              <strong>Pagina contatti</strong>
+              <small>Verifica recapiti, mappa e modulo contatti.</small>
+            </div>
+          </a>
+        </div>
+      </aside>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div>
+      <h3>Ferramenta Brizzi Admin</h3>
+      <p>Dashboard gestionale per prodotti, ordini e pagamenti.</p>
+    </div>
+
+    <div>
+      <h4>Gestione</h4>
+      <a href="admin-dashboard.html">Dashboard</a>
+      <a href="admin-ordini.html">Ordini</a>
+      <a href="admin-prodotti.html">Prodotti</a>
+    </div>
+
+    <div>
+      <h4>Sito</h4>
+      <a href="index.html">Home</a>
+      <a href="catalogo.html">Catalogo</a>
+      <a href="contatti.html">Contatti</a>
+    </div>
+  </footer>
+
+  <script src="admin-dashboard.js"></script>
+</body>
+</html>

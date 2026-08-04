@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Ordine completato | Ferramenta Brizzi</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" 
+    rel="stylesheet"
+  >
+</head>
+
+<body>
+
+  <div class="top-bar">
+    <p>Spedizione in tutta Italia • Ritiro gratuito in negozio</p>
+  </div>
+
+  <header class="header">
+    <a href="index.html" class="logo">
+      <div class="logo-box">F</div>
+      <div>
+        <span>Ferramenta</span>
+        <strong>Brizzi</strong>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="catalogo.html">Catalogo</a>
+      <a href="carrello.html">Carrello</a>
+      <a href="#">Contatti</a>
+    </nav>
+
+    <a href="catalogo.html" class="cart-btn">
+      Torna al catalogo
+    </a>
+  </header>
+
+  <main class="order-completed-page">
+
+    <section class="order-completed-box">
+      <div class="success-icon">✓</div>
+
+      <span>Ordine ricevuto</span>
+
+      <h1>Grazie per il tuo ordine!</h1>
+
+      <p>
+        Il tuo ordine è stato registrato correttamente.  
+        A breve riceverai le istruzioni per completare il pagamento o il ritiro,
+        in base al metodo scelto.
+      </p>
+
+      <div class="order-code-box">
+        <small>Codice ordine</small>
+        <strong id="orderCode">ORDINE NON DISPONIBILE</strong>
+      </div>
+
+      <div class="order-info-grid">
+        <div>
+          <small>Pagamento</small>
+          <strong id="paymentMethod">-</strong>
+        </div>
+
+        <div>
+          <small>Consegna</small>
+          <strong id="deliveryMethod">-</strong>
+        </div>
+
+        <div>
+          <small>Totale</small>
+          <strong id="orderTotalCompleted">€0,00</strong>
+        </div>
+      </div>
+
+      <div class="completed-actions">
+        <a href="catalogo.html" class="btn btn-red">Continua gli acquisti</a>
+        <a href="index.html" class="btn btn-blue">Torna alla home</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div>
+      <h3>Ferramenta Online</h3>
+      <p>Prodotti per casa, lavoro, edilizia e fai da te.</p>
+    </div>
+
+    <div>
+      <h4>Negozio</h4>
+      <a href="catalogo.html">Catalogo</a>
+      <a href="#">Offerte</a>
+      <a href="#">Nuovi arrivi</a>
+    </div>
+
+    <div>
+      <h4>Assistenza</h4>
+      <a href="#">Contatti</a>
+      <a href="#">Spedizioni</a>
+      <a href="#">Pagamenti</a>
+    </div>
+    <div>
+  <h4>Informazioni</h4>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="cookie.html">Cookie Policy</a>
+  <a href="termini.html">Termini e Condizioni</a>
+  <a href="spedizioni-resi.html">Spedizioni e Resi</a>
+  <a href="pagamenti.html">Pagamenti</a>
+</div>
+  </footer>
+
+  <script>
+    const lastOrder = JSON.parse(localStorage.getItem("lastOrder"));
+
+    function formatPrice(price) {
+      return new Intl.NumberFormat("it-IT", {
+        style: "currency",
+        currency: "EUR"
+      }).format(price || 0);
+    }
+
+    function formatPayment(payment) {
+      const payments = {
+        nexi: "Nexi",
+        paypal: "PayPal",
+        contrassegno: "Contrassegno",
+        negozio: "Paga in negozio"
+      };
+
+      return payments[payment] || "-";
+    }
+
+    function formatDelivery(delivery) {
+      const deliveries = {
+        home: "Spedizione a domicilio",
+        pickup: "Ritiro in negozio"
+      };
+
+      return deliveries[delivery] || "-";
+    }
+
+    if (lastOrder) {
+      document.getElementById("orderCode").textContent = lastOrder.codice;
+      document.getElementById("paymentMethod").textContent = formatPayment(lastOrder.pagamento);
+      document.getElementById("deliveryMethod").textContent = formatDelivery(lastOrder.consegna);
+      document.getElementById("orderTotalCompleted").textContent = formatPrice(lastOrder.totale);
+    }
+  </script>
+
+</body>
+</html>

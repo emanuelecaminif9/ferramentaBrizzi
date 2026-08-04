@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Admin Ordini | Ferramenta Brizzi</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" 
+    rel="stylesheet"
+  >
+</head>
+
+<body>
+
+  <div class="top-bar">
+    <p>Pannello admin • Gestione ordini Ferramenta Brizzi</p>
+  </div>
+
+  <header class="header">
+    <a href="admin-dashboard.html" class="logo">
+      <div class="logo-box">B</div>
+      <div>
+        <span>Admin</span>
+        <strong>Brizzi</strong>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a href="admin-dashboard.html">Dashboard</a>
+      <a href="admin-ordini.html">Ordini</a>
+      <a href="admin-prodotti.html">Prodotti</a>
+      <a href="index.html">Sito</a>
+    </nav>
+
+    <button id="logoutAdmin" class="cart-btn">Logout</button>
+  </header>
+
+  <section class="admin-hero">
+    <span class="tag">Area amministratore</span>
+
+    <h1>Gestione ordini</h1>
+
+    <p>
+      Controlla gli ordini ricevuti, verifica pagamento, consegna, prodotti acquistati
+      e aggiorna lo stato dell’ordine.
+    </p>
+  </section>
+
+  <main class="admin-page">
+
+    <div class="admin-toolbar">
+      <div>
+        <span id="ordersCount">0 ordini trovati</span>
+        <h2>Ordini ricevuti</h2>
+      </div>
+
+      <button id="refreshOrders" class="admin-refresh-btn">
+        Aggiorna ordini
+      </button>
+    </div>
+
+    <div id="ordersList" class="orders-list">
+      <div class="admin-loading">
+        Caricamento ordini...
+      </div>
+    </div>
+
+    <div id="emptyOrders" class="empty-admin">
+      <h3>Nessun ordine trovato</h3>
+      <p>Quando arriveranno ordini dal sito, compariranno qui.</p>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div>
+      <h3>Ferramenta Brizzi Admin</h3>
+      <p>Gestione ordini, prodotti e pagamenti.</p>
+    </div>
+
+    <div>
+      <h4>Gestione</h4>
+      <a href="admin-dashboard.html">Dashboard</a>
+      <a href="admin-ordini.html">Ordini</a>
+      <a href="admin-prodotti.html">Prodotti</a>
+    </div>
+
+    <div>
+      <h4>Sito</h4>
+      <a href="index.html">Home</a>
+      <a href="catalogo.html">Catalogo</a>
+      <a href="contatti.html">Contatti</a>
+    </div>
+  </footer>
+
+  <script src="admin-ordini.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Dettaglio prodotto | Ferramenta Brizzi</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" 
+    rel="stylesheet"
+  >
+</head>
+
+<body>
+
+  <div class="top-bar">
+    <p>Spedizione in tutta Italia • Ritiro gratuito in negozio</p>
+  </div>
+
+  <header class="header">
+    <a href="index.html" class="logo">
+      <div class="logo-box">F</div>
+      <div>
+        <span>Ferramenta</span>
+        <strong>Brizzi</strong>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="catalogo.html">Catalogo</a>
+      <a href="#">Offerte</a>
+      <a href="#">Contatti</a>
+    </nav>
+
+    <a href="carrello.html" class="cart-btn">
+      Carrello <span id="cartCount">0</span>
+    </a>
+  </header>
+
+  <main class="product-detail-page">
+
+    <a href="catalogo.html" class="back-to-catalog">
+      ← Torna al catalogo
+    </a>
+
+    <section id="productDetail" class="product-detail-card">
+      <!-- Prodotto caricato da prodotto.js -->
+    </section>
+
+    <section id="productNotFound" class="product-not-found">
+      <h1>Prodotto non trovato</h1>
+      <p>Il prodotto che stai cercando non è disponibile o è stato rimosso.</p>
+      <a href="catalogo.html" class="btn btn-red">Torna al catalogo</a>
+    </section>
+
+  </main>
+
+  <div class="cart-toast" id="cartToast">
+    Prodotto aggiunto al carrello
+  </div>
+
+  <footer class="footer">
+    <div>
+      <h3>Ferramenta Online</h3>
+      <p>Prodotti per casa, lavoro, edilizia e fai da te.</p>
+    </div>
+
+    <div>
+      <h4>Negozio</h4>
+      <a href="catalogo.html">Catalogo</a>
+      <a href="#">Offerte</a>
+      <a href="#">Nuovi arrivi</a>
+    </div>
+
+    <div>
+      <h4>Assistenza</h4>
+      <a href="#">Contatti</a>
+      <a href="#">Spedizioni</a>
+      <a href="#">Pagamenti</a>
+    </div>
+    <div>
+  <h4>Informazioni</h4>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="cookie.html">Cookie Policy</a>
+  <a href="termini.html">Termini e Condizioni</a>
+  <a href="spedizioni-resi.html">Spedizioni e Resi</a>
+  <a href="pagamenti.html">Pagamenti</a>
+</div>
+  </footer>
+
+  <script src="prodotto.js"></script>
+</body>
+</html>

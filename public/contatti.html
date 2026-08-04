@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Contatti | Ferramenta Brizzi</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" 
+    rel="stylesheet"
+  >
+</head>
+
+<body>
+
+  <div class="top-bar">
+    <p>Assistenza clienti • Spedizione a domicilio • Ritiro in negozio</p>
+  </div>
+
+  <header class="header">
+    <a href="index.html" class="logo">
+      <div class="logo-box">B</div>
+      <div>
+        <span>Ferramenta</span>
+        <strong>Brizzi</strong>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="catalogo.html">Catalogo</a>
+      <a href="carrello.html">Carrello</a>
+      <a href="contatti.html">Contatti</a>
+    </nav>
+
+    <a href="carrello.html" class="cart-btn">
+      Carrello <span id="cartCount">0</span>
+    </a>
+  </header>
+
+  <section class="contact-hero">
+    <span class="tag">Contattaci</span>
+
+    <h1>Hai bisogno di informazioni o assistenza?</h1>
+
+    <p>
+      Siamo a disposizione per aiutarti nella scelta dei prodotti, verificare disponibilità,
+      spedizioni, ordini online o ritiro direttamente in ferramenta.
+    </p>
+  </section>
+
+  <main class="contact-page">
+
+    <section class="contact-info-section">
+
+      <div class="contact-card">
+        <span>📍</span>
+        <h3>Dove siamo</h3>
+        <p>
+          Ferramenta Brizzi<br>
+          Via Nome Strada, 00<br>
+          Città, Provincia
+        </p>
+      </div>
+
+      <div class="contact-card">
+        <span>📞</span>
+        <h3>Telefono</h3>
+        <p>
+          Chiamaci per disponibilità prodotti, ordini o informazioni rapide.
+        </p>
+        <a href="tel:+390000000000">+39 000 000 0000</a>
+      </div>
+
+      <div class="contact-card">
+        <span>✉️</span>
+        <h3>Email</h3>
+        <p>
+          Scrivici per richieste, preventivi o assistenza sugli ordini.
+        </p>
+        <a href="mailto:info@ferramentabrizzi.it">info@ferramentabrizzi.it</a>
+      </div>
+
+      <div class="contact-card">
+        <span>🕒</span>
+        <h3>Orari</h3>
+        <p>
+          Lunedì - Sabato<br>
+          08:30 - 13:00 / 15:30 - 19:30<br>
+          Domenica chiuso
+        </p>
+      </div>
+
+    </section>
+
+    <section class="contact-form-section">
+
+      <div class="contact-form-box">
+        <span class="tag">Modulo rapido</span>
+
+        <h2>Invia una richiesta</h2>
+
+        <p>
+          Compila il modulo e ti ricontatteremo il prima possibile.
+        </p>
+
+        <form id="contactForm" class="contact-form">
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="nome">Nome *</label>
+              <input type="text" id="nome" placeholder="Il tuo nome" required>
+            </div>
+
+            <div class="form-group">
+              <label for="telefono">Telefono *</label>
+              <input type="tel" id="telefono" placeholder="Il tuo numero" required>
+            </div>
+
+            <div class="form-group full">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="La tua email">
+            </div>
+
+            <div class="form-group full">
+              <label for="oggetto">Oggetto *</label>
+              <input type="text" id="oggetto" placeholder="Es. Disponibilità prodotto, ordine, preventivo..." required>
+            </div>
+
+            <div class="form-group full">
+              <label for="messaggio">Messaggio *</label>
+              <textarea id="messaggio" rows="5" placeholder="Scrivi qui la tua richiesta..." required></textarea>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-red">
+            Invia richiesta
+          </button>
+
+          <p id="contactMessage" class="contact-message"></p>
+
+        </form>
+      </div>
+
+      <div class="contact-side-box">
+        <div class="contact-side-icon">🧰</div>
+
+        <h3>Consulenza sui prodotti</h3>
+
+        <p>
+          Non sai quale utensile, vernice, vite o accessorio scegliere? Scrivici o passa in negozio:
+          ti aiutiamo a trovare il prodotto giusto.
+        </p>
+
+        <a 
+          href="https://wa.me/390000000000?text=Ciao,%20vorrei%20informazioni%20su%20un%20prodotto%20della%20ferramenta."
+          target="_blank"
+          class="btn btn-blue"
+        >
+          Scrivi su WhatsApp
+        </a>
+      </div>
+
+    </section>
+
+    <section class="map-section">
+      <div class="map-placeholder">
+        <span>📍</span>
+        <h3>Mappa negozio</h3>
+        <p>
+          Qui puoi inserire la mappa Google Maps della ferramenta.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div>
+      <h3>Ferramenta Brizzi</h3>
+      <p>Prodotti per casa, lavoro, edilizia e fai da te.</p>
+    </div>
+
+    <div>
+      <h4>Negozio</h4>
+      <a href="catalogo.html">Catalogo</a>
+      <a href="carrello.html">Carrello</a>
+      <a href="contatti.html">Contatti</a>
+    </div>
+
+    <div>
+      <h4>Assistenza</h4>
+      <a href="contatti.html">Contatti</a>
+      <a href="#">Spedizioni</a>
+      <a href="#">Pagamenti</a>
+    </div>
+    <div>
+  <h4>Informazioni</h4>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="cookie.html">Cookie Policy</a>
+  <a href="termini.html">Termini e Condizioni</a>
+  <a href="spedizioni-resi.html">Spedizioni e Resi</a>
+  <a href="pagamenti.html">Pagamenti</a>
+</div>
+  </footer>
+
+  <script src="contatti.js"></script>
+</body>
+</html>

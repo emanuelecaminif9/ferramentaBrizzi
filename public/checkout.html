@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Checkout | Ferramenta Brizzi</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" 
+    rel="stylesheet"
+  >
+</head>
+
+<body>
+
+  <div class="top-bar">
+    <p>Spedizione in tutta Italia • Ritiro gratuito in negozio</p>
+  </div>
+
+  <header class="header">
+    <a href="index.html" class="logo">
+      <div class="logo-box">F</div>
+      <div>
+        <span>Ferramenta</span>
+        <strong>Online</strong>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="catalogo.html">Catalogo</a>
+      <a href="carrello.html">Carrello</a>
+      <a href="#">Contatti</a>
+    </nav>
+
+    <a href="carrello.html" class="cart-btn">
+      Carrello <span id="cartCount">0</span>
+    </a>
+  </header>
+
+  <section class="checkout-hero">
+    <span class="tag">Checkout</span>
+    <h1>Completa il tuo ordine.</h1>
+    <p>Inserisci i tuoi dati e scegli il metodo di pagamento.</p>
+  </section>
+
+  <main class="checkout-page">
+
+    <section class="checkout-form-section">
+
+      <form id="checkoutForm" class="checkout-form">
+
+        <div class="checkout-block">
+          <h2>Dati cliente</h2>
+
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Nome</label>
+              <input type="text" id="nome" required>
+            </div>
+
+            <div class="form-group">
+              <label>Cognome</label>
+              <input type="text" id="cognome" required>
+            </div>
+
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" id="email" required>
+            </div>
+
+            <div class="form-group">
+              <label>Telefono</label>
+              <input type="tel" id="telefono" required>
+            </div>
+          </div>
+        </div>
+
+        <div class="checkout-block">
+          <h2>Consegna</h2>
+
+          <div class="delivery-options">
+            <label class="option-card">
+              <input type="radio" name="delivery" value="home" checked>
+              <div>
+                <strong>Spedizione a domicilio</strong>
+                <p>Consegna standard a casa.</p>
+              </div>
+            </label>
+
+            <label class="option-card">
+              <input type="radio" name="delivery" value="pickup">
+              <div>
+                <strong>Ritiro in negozio</strong>
+                <p>Ritira gratuitamente in ferramenta.</p>
+              </div>
+            </label>
+          </div>
+
+          <div id="shippingFields" class="shipping-fields">
+            <div class="form-grid">
+              <div class="form-group full">
+                <label>Indirizzo</label>
+                <input type="text" id="indirizzo">
+              </div>
+
+              <div class="form-group">
+                <label>Città</label>
+                <input type="text" id="citta">
+              </div>
+
+              <div class="form-group">
+                <label>CAP</label>
+                <input type="text" id="cap">
+              </div>
+
+              <div class="form-group">
+                <label>Provincia</label>
+                <input type="text" id="provincia">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="checkout-block">
+          <h2>Metodo di pagamento</h2>
+
+          <div class="payment-options">
+
+            <label class="payment-card">
+              <input type="radio" name="payment" value="nexi" checked>
+              <div>
+                <strong>Carta di Credito</strong>
+                <p>Paga online con carta.</p>
+              </div>
+            </label>
+
+            <label class="payment-card">
+              <input type="radio" name="payment" value="paypal">
+              <div>
+                <strong>PayPal</strong>
+                <p>Paga con PayPal o carta.</p>
+              </div>
+            </label>
+
+            <label class="payment-card">
+              <input type="radio" name="payment" value="contrassegno">
+              <div>
+                <strong>Contrassegno</strong>
+                <p>Paga alla consegna.</p>
+              </div>
+            </label>
+
+            <label class="payment-card">
+              <input type="radio" name="payment" value="negozio">
+              <div>
+                <strong>Paga in negozio</strong>
+                <p>Paga quando ritiri.</p>
+              </div>
+            </label>
+
+          </div>
+
+          <p id="paymentMessage" class="payment-message">
+            Hai scelto Nexi: il pagamento online verrà collegato più avanti.
+          </p>
+        </div>
+
+        <div class="checkout-block">
+          <h2>Note ordine</h2>
+
+          <div class="form-group">
+            <label>Note</label>
+            <textarea id="note" rows="4" placeholder="Scrivi eventuali note..."></textarea>
+          </div>
+        </div>
+
+        <button type="submit" class="confirm-order-btn">
+          Conferma ordine
+        </button>
+
+      </form>
+
+      <div id="successBox" class="success-box">
+        <h2>Ordine confermato!</h2>
+        <p>Il tuo ordine è stato salvato temporaneamente nel browser.</p>
+        <a href="index.html" class="btn btn-red">Torna alla home</a>
+      </div>
+
+    </section>
+
+    <aside class="checkout-summary">
+      <h3>Riepilogo ordine</h3>
+
+      <div id="checkoutItems" class="checkout-items">
+        <!-- prodotti dal carrello -->
+      </div>
+
+      <div class="summary-row">
+        <span>Totale prodotti</span>
+        <strong id="subtotal">€0,00</strong>
+      </div>
+
+      <div class="summary-row">
+        <span>Spedizione</span>
+        <strong id="shipping">€6,90</strong>
+      </div>
+
+      <div class="summary-total">
+        <span>Totale ordine</span>
+        <strong id="total">€0,00</strong>
+      </div>
+    </aside>
+
+  </main>
+
+  <footer class="footer">
+    <div>
+      <h3>Ferramenta Online</h3>
+      <p>Prodotti per casa, lavoro, edilizia e fai da te.</p>
+    </div>
+
+    <div>
+      <h4>Negozio</h4>
+      <a href="catalogo.html">Catalogo</a>
+      <a href="#">Offerte</a>
+      <a href="#">Nuovi arrivi</a>
+    </div>
+
+    <div>
+      <h4>Assistenza</h4>
+      <a href="#">Contatti</a>
+      <a href="#">Spedizioni</a>
+      <a href="#">Pagamenti</a>
+    </div>
+    <div>
+  <h4>Informazioni</h4>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="cookie.html">Cookie Policy</a>
+  <a href="termini.html">Termini e Condizioni</a>
+  <a href="spedizioni-resi.html">Spedizioni e Resi</a>
+  <a href="pagamenti.html">Pagamenti</a>
+</div>
+  </footer>
+
+  <script src="checkout.js"></script>
+</body>
+</html>

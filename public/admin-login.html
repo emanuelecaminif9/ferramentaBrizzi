@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Login Admin | Ferramenta Brizzi</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link 
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" 
+    rel="stylesheet"
+  >
+</head>
+
+<body>
+
+  <main class="admin-login-page">
+
+    <section class="admin-login-box">
+
+      <a href="index.html" class="logo login-logo">
+        <div class="logo-box">F</div>
+        <div>
+          <span>Ferramenta</span>
+          <strong>Brizzi</strong>
+        </div>
+      </a>
+
+      <span class="tag">Accesso riservato</span>
+
+      <h1>Login amministratore</h1>
+
+      <p>
+        Inserisci username e password per accedere alla gestione ordini e prodotti.
+      </p>
+
+      <form id="adminLoginForm" class="admin-login-form">
+
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input 
+            type="text" 
+            id="username" 
+            placeholder="Es. admin" 
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input 
+            type="password" 
+            id="password" 
+            placeholder="Inserisci password" 
+            required
+          >
+        </div>
+
+        <button type="submit" class="admin-login-btn">
+          Accedi
+        </button>
+
+        <p id="loginMessage" class="login-message"></p>
+
+      </form>
+
+      <a href="index.html" class="back-site-link">
+        Torna al sito
+      </a>
+
+    </section>
+
+  </main>
+
+  <script src="admin-login.js"></script>
+</body>
+</html>
